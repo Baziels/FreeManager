@@ -1,0 +1,1488 @@
+136;Brasil / SERIE A
+137;Brasil / SERIE A
+274;Brasil / SERIE A
+1245;Brasil / SERIE A
+1246;Brasil / SERIE A
+1247;Brasil / SERIE A
+1248;Brasil / SERIE A
+1249;Brasil / SERIE A
+1250;Brasil / SERIE A
+1252;Brasil / SERIE A
+1254;Brasil / SERIE A
+1255;Brasil / SERIE A
+1930;Brasil / SERIE A
+1931;Brasil / SERIE A
+1937;Brasil / SERIE A
+2453;Brasil / SERIE A
+2459;Brasil / SERIE A
+4108;Brasil / SERIE A
+5145;Brasil / SERIE A
+5767;Brasil / SERIE A
+1933;Brasil / SERIE B
+1935;Brasil / SERIE B
+1936;Brasil / SERIE B
+2450;Brasil / SERIE B
+2451;Brasil / SERIE B
+2452;Brasil / SERIE B
+2454;Brasil / SERIE B
+2460;Brasil / SERIE B
+2465;Brasil / SERIE B
+2468;Brasil / SERIE B
+2506;Brasil / SERIE B
+5048;Brasil / SERIE B
+5137;Brasil / SERIE B
+5139;Brasil / SERIE B
+5142;Brasil / SERIE B
+5143;Brasil / SERIE B
+5433;Brasil / SERIE B
+5768;Brasil / SERIE B
+5909;Brasil / SERIE B
+5973;Brasil / SERIE B
+4959;Brasil / SERIE C
+5148;Brasil / SERIE C
+5573;Brasil / SERIE C
+71580;Brasil / SERIE C
+71583;Brasil / SERIE C
+71586;Brasil / SERIE C
+71592;Brasil / SERIE C
+71593;Brasil / SERIE D
+71594;Brasil / SERIE C
+71595;Brasil / SERIE C
+71596;Brasil / SERIE C
+71597;Brasil / SERIE C
+71598;Brasil / SERIE C
+71599;Brasil / SERIE C
+71600;Brasil / SERIE C
+71601;Brasil / SERIE C
+71602;Brasil / SERIE D
+71603;Brasil / SERIE C
+71604;Brasil / SERIE C
+71605;Brasil / SERIE C
+71606;Brasil / SERIE C
+71607;Brasil / SERIE C
+71608;Brasil / SERIE C
+71610;Brasil / SERIE C
+71901;Brasil / SERIE C
+71928;Brasil / SERIE C
+71581;Brasil / SERIE D
+71582;Brasil / SERIE D
+71584;Brasil / SERIE D
+71585;Brasil / SERIE D
+71587;Brasil / SERIE D
+71609;Brasil / SERIE D
+71611;Brasil / SERIE D
+71612;Brasil / SERIE D
+71613;Brasil / SERIE D
+71614;Brasil / SERIE D
+71615;Brasil / SERIE D
+71616;Brasil / SERIE D
+71617;Brasil / SERIE D
+71618;Brasil / SERIE D
+71619;Brasil / SERIE D
+71620;Brasil / SERIE D
+71621;Brasil / SERIE D
+71622;Brasil / SERIE D
+71623;Brasil / SERIE D
+71624;Brasil / SERIE D
+71842;Brasil / SERIE D
+71843;Brasil / SERIE D
+71874;Brasil / SERIE D
+71875;Brasil / SERIE D
+71876;Brasil / SERIE D
+71882;Brasil / SERIE D
+71883;Brasil / SERIE D
+71885;Brasil / SERIE D
+71886;Brasil / SERIE D
+71887;Brasil / SERIE D
+71888;Brasil / SERIE D
+71889;Brasil / SERIE D
+71890;Brasil / SERIE D
+71891;Brasil / SERIE D
+71892;Brasil / SERIE D
+71893;Brasil / SERIE D
+71894;Brasil / SERIE D
+71895;Brasil / SERIE D
+71896;Brasil / SERIE D
+71897;Brasil / SERIE D
+71898;Brasil / SERIE D
+71899;Brasil / SERIE D
+71900;Brasil / SERIE D
+71902;Brasil / SERIE D
+71903;Brasil / SERIE D
+71904;Brasil / SERIE D
+71905;Brasil / SERIE D
+71906;Brasil / SERIE D
+71907;Brasil / SERIE D
+71908;Brasil / SERIE D
+71909;Brasil / SERIE D
+71910;Brasil / SERIE D
+71911;Brasil / SERIE D
+71912;Brasil / SERIE D
+71913;Brasil / SERIE D
+71914;Brasil / SERIE D
+71915;Brasil / SERIE D
+71916;Brasil / SERIE D
+71917;Brasil / SERIE D
+71918;Brasil / SERIE D
+71919;Brasil / SERIE D
+71920;Brasil / SERIE D
+71921;Brasil / SERIE D
+71922;Brasil / SERIE D
+71923;Brasil / SERIE D
+71924;Brasil / SERIE D
+71925;Brasil / SERIE D
+71926;Brasil / SERIE D
+71927;Brasil / SERIE D
+71929;Brasil / SERIE D
+71930;Brasil / SERIE D
+71931;Brasil / SERIE D
+71932;Brasil / SERIE D
+71933;Brasil / SERIE D
+71934;Brasil / SERIE D
+71935;Brasil / SERIE D
+71936;Brasil / SERIE D
+71937;Brasil / SERIE D
+71938;Brasil / SERIE D
+71939;Brasil / SERIE D
+71940;Brasil / SERIE D
+71941;Brasil / SERIE D
+71942;Brasil / SERIE D
+71943;Brasil / SERIE D
+71944;Brasil / SERIE D
+71945;Brasil / SERIE D
+71946;Brasil / SERIE D
+71947;Brasil / SERIE D
+71948;Brasil / SERIE D
+71951;Brasil / SERIE D
+71962;Brasil / SERIE D
+71964;Brasil / SERIE D
+72059;Brasil / SERIE D
+71844;Brasil / OUTROS DO BRASIL
+71845;Brasil / OUTROS DO BRASIL
+71872;Brasil / OUTROS DO BRASIL
+71873;Brasil / OUTROS DO BRASIL
+71877;Brasil / OUTROS DO BRASIL
+71878;Brasil / OUTROS DO BRASIL
+71879;Brasil / OUTROS DO BRASIL
+71880;Brasil / OUTROS DO BRASIL
+71881;Brasil / OUTROS DO BRASIL
+71884;Brasil / OUTROS DO BRASIL
+71949;Brasil / OUTROS DO BRASIL
+71950;Brasil / OUTROS DO BRASIL
+71952;Brasil / OUTROS DO BRASIL
+71953;Brasil / OUTROS DO BRASIL
+71954;Brasil / OUTROS DO BRASIL
+71955;Brasil / OUTROS DO BRASIL
+71956;Brasil / OUTROS DO BRASIL
+71957;Brasil / OUTROS DO BRASIL
+71958;Brasil / OUTROS DO BRASIL
+71959;Brasil / OUTROS DO BRASIL
+71960;Brasil / OUTROS DO BRASIL
+71961;Brasil / OUTROS DO BRASIL
+71963;Brasil / OUTROS DO BRASIL
+71965;Brasil / OUTROS DO BRASIL
+71966;Brasil / OUTROS DO BRASIL
+71967;Brasil / OUTROS DO BRASIL
+71968;Brasil / OUTROS DO BRASIL
+71969;Brasil / OUTROS DO BRASIL
+71970;Brasil / OUTROS DO BRASIL
+71971;Brasil / OUTROS DO BRASIL
+71972;Brasil / OUTROS DO BRASIL
+71973;Brasil / OUTROS DO BRASIL
+71974;Brasil / OUTROS DO BRASIL
+71975;Brasil / OUTROS DO BRASIL
+71976;Brasil / OUTROS DO BRASIL
+71977;Brasil / OUTROS DO BRASIL
+71978;Brasil / OUTROS DO BRASIL
+71979;Brasil / OUTROS DO BRASIL
+71980;Brasil / OUTROS DO BRASIL
+71981;Brasil / OUTROS DO BRASIL
+71982;Brasil / OUTROS DO BRASIL
+71983;Brasil / OUTROS DO BRASIL
+71984;Brasil / OUTROS DO BRASIL
+71985;Brasil / OUTROS DO BRASIL
+71986;Brasil / OUTROS DO BRASIL
+71987;Brasil / OUTROS DO BRASIL
+71988;Brasil / OUTROS DO BRASIL
+71989;Brasil / OUTROS DO BRASIL
+71990;Brasil / OUTROS DO BRASIL
+71991;Brasil / OUTROS DO BRASIL
+71992;Brasil / OUTROS DO BRASIL
+71993;Brasil / OUTROS DO BRASIL
+71994;Brasil / OUTROS DO BRASIL
+71995;Brasil / OUTROS DO BRASIL
+71996;Brasil / OUTROS DO BRASIL
+71997;Brasil / OUTROS DO BRASIL
+71998;Brasil / OUTROS DO BRASIL
+71999;Brasil / OUTROS DO BRASIL
+72000;Brasil / OUTROS DO BRASIL
+72001;Brasil / OUTROS DO BRASIL
+72002;Brasil / OUTROS DO BRASIL
+72003;Brasil / OUTROS DO BRASIL
+72004;Brasil / OUTROS DO BRASIL
+72005;Brasil / OUTROS DO BRASIL
+72006;Brasil / OUTROS DO BRASIL
+72007;Brasil / OUTROS DO BRASIL
+72008;Brasil / OUTROS DO BRASIL
+72009;Brasil / OUTROS DO BRASIL
+72010;Brasil / OUTROS DO BRASIL
+72011;Brasil / OUTROS DO BRASIL
+72012;Brasil / OUTROS DO BRASIL
+72013;Brasil / OUTROS DO BRASIL
+72014;Brasil / OUTROS DO BRASIL
+72015;Brasil / OUTROS DO BRASIL
+72016;Brasil / OUTROS DO BRASIL
+72017;Brasil / OUTROS DO BRASIL
+72018;Brasil / OUTROS DO BRASIL
+72019;Brasil / OUTROS DO BRASIL
+72020;Brasil / OUTROS DO BRASIL
+72021;Brasil / OUTROS DO BRASIL
+72022;Brasil / OUTROS DO BRASIL
+72023;Brasil / OUTROS DO BRASIL
+72024;Brasil / OUTROS DO BRASIL
+72025;Brasil / OUTROS DO BRASIL
+72026;Brasil / OUTROS DO BRASIL
+72027;Brasil / OUTROS DO BRASIL
+72028;Brasil / OUTROS DO BRASIL
+72029;Brasil / OUTROS DO BRASIL
+72030;Brasil / OUTROS DO BRASIL
+72031;Brasil / OUTROS DO BRASIL
+72032;Brasil / OUTROS DO BRASIL
+72033;Brasil / OUTROS DO BRASIL
+72034;Brasil / OUTROS DO BRASIL
+72035;Brasil / OUTROS DO BRASIL
+72036;Brasil / OUTROS DO BRASIL
+72037;Brasil / OUTROS DO BRASIL
+72038;Brasil / OUTROS DO BRASIL
+72039;Brasil / OUTROS DO BRASIL
+72040;Brasil / OUTROS DO BRASIL
+72041;Brasil / OUTROS DO BRASIL
+72042;Brasil / OUTROS DO BRASIL
+72043;Brasil / OUTROS DO BRASIL
+72044;Brasil / OUTROS DO BRASIL
+72045;Brasil / OUTROS DO BRASIL
+72046;Brasil / OUTROS DO BRASIL
+72047;Brasil / OUTROS DO BRASIL
+72048;Brasil / OUTROS DO BRASIL
+72049;Brasil / OUTROS DO BRASIL
+72050;Brasil / OUTROS DO BRASIL
+72051;Brasil / OUTROS DO BRASIL
+72052;Brasil / OUTROS DO BRASIL
+72053;Brasil / OUTROS DO BRASIL
+72054;Brasil / OUTROS DO BRASIL
+72055;Brasil / OUTROS DO BRASIL
+72056;Brasil / OUTROS DO BRASIL
+72057;Brasil / OUTROS DO BRASIL
+72058;Brasil / OUTROS DO BRASIL
+72060;Brasil / OUTROS DO BRASIL
+72061;Brasil / OUTROS DO BRASIL
+72062;Brasil / OUTROS DO BRASIL
+72063;Brasil / OUTROS DO BRASIL
+72064;Brasil / OUTROS DO BRASIL
+72065;Brasil / OUTROS DO BRASIL
+72066;Brasil / OUTROS DO BRASIL
+72067;Brasil / OUTROS DO BRASIL
+72068;Brasil / OUTROS DO BRASIL
+72207;Brasil / OUTROS DO BRASIL
+72208;Brasil / OUTROS DO BRASIL
+72209;Brasil / OUTROS DO BRASIL
+72210;Brasil / OUTROS DO BRASIL
+72211;Brasil / OUTROS DO BRASIL
+72212;Brasil / OUTROS DO BRASIL
+72213;Brasil / OUTROS DO BRASIL
+72214;Brasil / OUTROS DO BRASIL
+72238;Brasil / OUTROS DO BRASIL
+72277;Brasil / OUTROS DO BRASIL
+72278;Brasil / OUTROS DO BRASIL
+72279;Brasil / OUTROS DO BRASIL
+72280;Brasil / OUTROS DO BRASIL
+72281;Brasil / OUTROS DO BRASIL
+72282;Brasil / OUTROS DO BRASIL
+72283;Brasil / OUTROS DO BRASIL
+72416;Brasil / OUTROS DO BRASIL
+72417;Brasil / OUTROS DO BRASIL
+72418;Brasil / OUTROS DO BRASIL
+72419;Brasil / OUTROS DO BRASIL
+72420;Brasil / OUTROS DO BRASIL
+72421;Brasil / OUTROS DO BRASIL
+72422;Brasil / OUTROS DO BRASIL
+72423;Brasil / OUTROS DO BRASIL
+72424;Brasil / OUTROS DO BRASIL
+72425;Brasil / OUTROS DO BRASIL
+72426;Brasil / OUTROS DO BRASIL
+72427;Brasil / OUTROS DO BRASIL
+72428;Brasil / OUTROS DO BRASIL
+72429;Brasil / OUTROS DO BRASIL
+72430;Brasil / OUTROS DO BRASIL
+72431;Brasil / OUTROS DO BRASIL
+72432;Brasil / OUTROS DO BRASIL
+72433;Brasil / OUTROS DO BRASIL
+72434;Brasil / OUTROS DO BRASIL
+72435;Brasil / OUTROS DO BRASIL
+72436;Brasil / OUTROS DO BRASIL
+72437;Brasil / OUTROS DO BRASIL
+1262;Uruguai
+1263;Uruguai
+71763;Uruguai
+71764;Uruguai
+71765;Uruguai
+71766;Uruguai
+71767;Uruguai
+71768;Uruguai
+71769;Uruguai
+71770;Uruguai
+71771;Uruguai
+71772;Uruguai
+71773;Uruguai
+71774;Uruguai
+71775;Uruguai
+71776;Uruguai
+1256;Chile
+2191;Chile
+2192;Chile
+2208;Chile
+2209;Chile
+2360;Chile
+2541;Chile
+2543;Chile
+2544;Chile
+2545;Chile
+2546;Chile
+2548;Chile
+2553;Chile
+2699;Chile
+2707;Chile
+5980;Chile
+71749;Chile
+71750;Chile
+71751;Chile
+71752;Chile
+71753;Chile
+71754;Chile
+71755;Chile
+71756;Chile
+71757;Chile
+71758;Chile
+71759;Chile
+71760;Chile
+71761;Chile
+71762;Chile
+71840;Chile
+71841;Chile
+138;Argentina
+139;Argentina
+1236;Argentina
+1237;Argentina
+1238;Argentina
+1239;Argentina
+1240;Argentina
+1241;Argentina
+1242;Argentina
+1243;Argentina
+1244;Argentina
+1922;Argentina
+1924;Argentina
+1925;Argentina
+1926;Argentina
+1927;Argentina
+1929;Argentina
+2536;Argentina
+2538;Argentina
+2717;Argentina
+2719;Argentina
+2722;Argentina
+2726;Argentina
+2727;Argentina
+2730;Argentina
+4995;Argentina
+5046;Argentina
+5366;Argentina
+5454;Argentina
+5657;Argentina
+71588;Argentina
+71589;Argentina
+71713;Argentina
+71714;Argentina
+71715;Argentina
+71716;Argentina
+71717;Argentina
+71718;Argentina
+71719;Argentina
+71720;Argentina
+71721;Argentina
+71722;Argentina
+71723;Argentina
+71724;Argentina
+71725;Argentina
+71726;Argentina
+71727;Argentina
+71728;Argentina
+71729;Argentina
+71730;Argentina
+71731;Argentina
+71732;Argentina
+71733;Argentina
+71734;Argentina
+1907;Equador
+2658;Equador
+2659;Equador
+5458;Equador
+71786;Equador
+71787;Equador
+71788;Equador
+71789;Equador
+71790;Equador
+71791;Equador
+71792;Equador
+71793;Equador
+71794;Equador
+71795;Equador
+71796;Equador
+71797;Equador
+1260;Paraguai
+1261;Paraguai
+2198;Paraguai
+71777;Paraguai
+71778;Paraguai
+71779;Paraguai
+71780;Paraguai
+71781;Paraguai
+71782;Paraguai
+71783;Paraguai
+71784;Paraguai
+71785;Paraguai
+2283;Bolivia
+2502;Bolivia
+71813;Bolivia
+71814;Bolivia
+71815;Bolivia
+71816;Bolivia
+71817;Bolivia
+71818;Bolivia
+71819;Bolivia
+71820;Bolivia
+71821;Bolivia
+71822;Bolivia
+71823;Bolivia
+71824;Bolivia
+71825;Bolivia
+71826;Bolivia
+2215;Peru
+2216;Peru
+2287;Peru
+71798;Peru
+71799;Peru
+71800;Peru
+71801;Peru
+71802;Peru
+71803;Peru
+71804;Peru
+71805;Peru
+71806;Peru
+71807;Peru
+71808;Peru
+71809;Peru
+71810;Peru
+71811;Peru
+71812;Peru
+2218;Venezuela
+71827;Venezuela
+71828;Venezuela
+71829;Venezuela
+71830;Venezuela
+71831;Venezuela
+71832;Venezuela
+71833;Venezuela
+71834;Venezuela
+71835;Venezuela
+71836;Venezuela
+71837;Venezuela
+71838;Venezuela
+71839;Venezuela
+1257;Colombia
+1258;Colombia
+2193;Colombia
+2195;Colombia
+2210;Colombia
+2284;Colombia
+2285;Colombia
+2361;Colombia
+2650;Colombia
+2651;Colombia
+2652;Colombia
+2653;Colombia
+2654;Colombia
+2657;Colombia
+5207;Colombia
+5208;Colombia
+5370;Colombia
+5371;Colombia
+5373;Colombia
+5376;Colombia
+71590;Colombia
+71591;Colombia
+71735;Colombia
+71736;Colombia
+71737;Colombia
+71738;Colombia
+71739;Colombia
+71740;Colombia
+71741;Colombia
+71742;Colombia
+71743;Colombia
+71744;Colombia
+71745;Colombia
+71746;Colombia
+71747;Colombia
+71748;Colombia
+1264;Mexico
+1265;Mexico
+1778;Mexico
+1782;Mexico
+72193;Mexico
+72194;Mexico
+72195;Mexico
+72196;Mexico
+72197;Mexico
+72198;Mexico
+72199;Mexico
+72200;Mexico
+72201;Mexico
+72202;Mexico
+72203;Mexico
+72204;Mexico
+72205;Mexico
+72206;Mexico
+4148;EUA
+4151;EUA
+4153;EUA
+4155;EUA
+4156;EUA
+4157;EUA
+4158;EUA
+4160;EUA
+4162;EUA
+4163;EUA
+4164;EUA
+4166;EUA
+5061;EUA
+5062;EUA
+5736;EUA
+5737;EUA
+5738;EUA
+5739;EUA
+5740;EUA
+5741;EUA
+108;Espanha
+109;Espanha
+110;Espanha
+111;Espanha
+172;Espanha
+194;Espanha
+195;Espanha
+196;Espanha
+258;Espanha
+259;Espanha
+260;Espanha
+263;Espanha
+264;Espanha
+265;Espanha
+267;Espanha
+361;Espanha
+362;Espanha
+366;Espanha
+370;Espanha
+4145;Espanha
+261;Espanha
+266;Espanha
+357;Espanha
+359;Espanha
+363;Espanha
+364;Espanha
+1765;Espanha
+2187;Espanha
+4146;Espanha
+4247;Espanha
+4260;Espanha
+4272;Espanha
+4276;Espanha
+4302;Espanha
+4308;Espanha
+4395;Espanha
+5644;Espanha
+5895;Espanha
+71849;Espanha
+71850;Espanha
+71851;Espanha
+71852;Espanha
+112;França / Ligue 1 Uber Eats
+113;França / Ligue 1 Uber Eats
+114;França / Ligue 1 Uber Eats
+180;França / Ligue 1 Uber Eats
+181;França / Ligue 1 Uber Eats
+182;França / Ligue 1 Uber Eats
+212;França / Ligue 1 Uber Eats
+213;França / Ligue 1 Uber Eats
+217;França / Ligue 1 Uber Eats
+218;França / Ligue 1 Uber Eats
+221;França / Ligue 1 Uber Eats
+403;França / Ligue 1 Uber Eats
+413;França / Ligue 1 Uber Eats
+414;França / Ligue 1 Uber Eats
+420;França / Ligue 1 Uber Eats
+1329;França / Ligue 1 Uber Eats
+4211;França / Ligue 1 Uber Eats
+4213;França / Ligue 1 Uber Eats
+210;França / Ligue 2 BKT
+211;França / Ligue 2 BKT
+215;França / Ligue 2 BKT
+216;França / Ligue 2 BKT
+219;França / Ligue 2 BKT
+405;França / Ligue 2 BKT
+407;França / Ligue 2 BKT
+412;França / Ligue 2 BKT
+415;França / Ligue 2 BKT
+418;França / Ligue 2 BKT
+1330;França / Ligue 2 BKT
+1528;França / Ligue 2 BKT
+4123;França / Ligue 2 BKT
+4201;França / Ligue 2 BKT
+4206;França / Ligue 2 BKT
+4212;França / Ligue 2 BKT
+4370;França / Ligue 2 BKT
+4372;França / Ligue 2 BKT
+5099;França / Ligue 2 BKT
+5685;França / Ligue 2 BKT
+71857;França / Ligue 2 BKT
+100;Inglaterra / PREMIER LEAGUE
+101;Inglaterra / PREMIER LEAGUE
+102;Inglaterra / PREMIER LEAGUE
+103;Inglaterra / PREMIER LEAGUE
+104;Inglaterra / PREMIER LEAGUE
+106;Inglaterra / PREMIER LEAGUE
+107;Inglaterra / PREMIER LEAGUE
+173;Inglaterra / PREMIER LEAGUE
+177;Inglaterra / PREMIER LEAGUE
+178;Inglaterra / PREMIER LEAGUE
+179;Inglaterra / PREMIER LEAGUE
+377;Inglaterra / PREMIER LEAGUE
+382;Inglaterra / PREMIER LEAGUE
+386;Inglaterra / PREMIER LEAGUE
+389;Inglaterra / PREMIER LEAGUE
+396;Inglaterra / PREMIER LEAGUE
+1589;Inglaterra / PREMIER LEAGUE
+4071;Inglaterra / PREMIER LEAGUE
+4180;Inglaterra / PREMIER LEAGUE
+4183;Inglaterra / PREMIER LEAGUE
+105;Inglaterra / EFL Championship
+176;Inglaterra / EFL Championship
+201;Inglaterra / EFL Championship
+203;Inglaterra / EFL Championship
+205;Inglaterra / EFL Championship
+207;Inglaterra / EFL Championship
+208;Inglaterra / EFL Championship
+378;Inglaterra / EFL Championship
+383;Inglaterra / EFL Championship
+387;Inglaterra / EFL Championship
+388;Inglaterra / EFL Championship
+395;Inglaterra / EFL Championship
+398;Inglaterra / EFL Championship
+399;Inglaterra / EFL Championship
+1327;Inglaterra / EFL Championship
+1760;Inglaterra / EFL Championship
+1909;Inglaterra / EFL Championship
+4192;Inglaterra / EFL Championship
+4194;Inglaterra / EFL Championship
+4365;Inglaterra / EFL Championship
+6069;Inglaterra / EFL Championship
+71846;Inglaterra / EFL Championship
+71847;Inglaterra / EFL Championship
+71848;Inglaterra / EFL Championship
+204;Inglaterra / EFL League One
+394;Inglaterra / EFL League One
+5086;Inglaterra / EFL League One
+72324;Inglaterra / EFL League One
+72325;Inglaterra / EFL League One
+72326;Inglaterra / EFL League One
+72327;Inglaterra / EFL League One
+72328;Inglaterra / EFL League One
+72329;Inglaterra / EFL League One
+72330;Inglaterra / EFL League One
+72331;Inglaterra / EFL League One
+72332;Inglaterra / EFL League One
+72333;Inglaterra / EFL League One
+72334;Inglaterra / EFL League One
+72335;Inglaterra / EFL League One
+72336;Inglaterra / EFL League One
+72337;Inglaterra / EFL League One
+72338;Inglaterra / EFL League One
+72339;Inglaterra / EFL League One
+72340;Inglaterra / EFL League One
+72341;Inglaterra / EFL League One
+72342;Inglaterra / EFL League One
+72343;Inglaterra / EFL League One
+72344;Inglaterra / EFL League One
+72345;Inglaterra / EFL League Two
+72346;Inglaterra / EFL League Two
+72347;Inglaterra / EFL League Two
+72348;Inglaterra / EFL League Two
+72349;Inglaterra / EFL League Two
+72350;Inglaterra / EFL League Two
+72351;Inglaterra / EFL League Two
+72352;Inglaterra / EFL League Two
+72353;Inglaterra / EFL League Two
+72354;Inglaterra / EFL League Two
+72355;Inglaterra / EFL League Two
+72356;Inglaterra / EFL League Two
+72357;Inglaterra / EFL League Two
+72358;Inglaterra / EFL League Two
+72359;Inglaterra / EFL League Two
+72360;Inglaterra / EFL League Two
+72361;Inglaterra / EFL League Two
+72362;Inglaterra / EFL League Two
+72363;Inglaterra / EFL League Two
+72364;Inglaterra / EFL League Two
+72365;Inglaterra / EFL League Two
+72366;Inglaterra / EFL League Two
+72367;Inglaterra / EFL League Two
+72368;Inglaterra / EFL League Two
+119;Italia / SERIE A
+120;Italia / SERIE A
+121;Italia / SERIE A
+122;Italia / SERIE A
+123;Italia / SERIE A
+124;Italia / SERIE A
+125;Italia / SERIE A
+186;Italia / SERIE A
+190;Italia / SERIE A
+234;Italia / SERIE A
+320;Italia / SERIE A
+323;Italia / SERIE A
+327;Italia / SERIE A
+333;Italia / SERIE A
+1919;Italia / SERIE A
+4219;Italia / SERIE A
+4229;Italia / SERIE A
+4234;Italia / SERIE A
+4237;Italia / SERIE A
+4914;Italia / SERIE A
+235;Italia / SERIE B
+237;Italia / SERIE B
+238;Italia / SERIE B
+240;Italia / SERIE B
+336;Italia / SERIE B
+1362;Italia / SERIE B
+2320;Italia / SERIE B
+2517;Italia / SERIE B
+4141;Italia / SERIE B
+4218;Italia / SERIE B
+4220;Italia / SERIE B
+4228;Italia / SERIE B
+4230;Italia / SERIE B
+4233;Italia / SERIE B
+4241;Italia / SERIE B
+4379;Italia / SERIE B
+71853;Italia / SERIE B
+71854;Italia / SERIE B
+71855;Italia / SERIE B
+71856;Italia / SERIE B
+126;Alemanha / BUNDESLIGA
+127;Alemanha / BUNDESLIGA
+128;Alemanha / BUNDESLIGA
+129;Alemanha / BUNDESLIGA
+185;Alemanha / BUNDESLIGA
+225;Alemanha / BUNDESLIGA
+226;Alemanha / BUNDESLIGA
+227;Alemanha / BUNDESLIGA
+231;Alemanha / BUNDESLIGA
+436;Alemanha / BUNDESLIGA
+4124;Alemanha / BUNDESLIGA
+4126;Alemanha / BUNDESLIGA
+4137;Alemanha / BUNDESLIGA
+4140;Alemanha / BUNDESLIGA
+5010;Alemanha / BUNDESLIGA
+71631;Alemanha / BUNDESLIGA
+71636;Alemanha / BUNDESLIGA
+71640;Alemanha / BUNDESLIGA
+232;Alemanha / BUNDESLIGA
+4139;Alemanha / BUNDESLIGA
+5009;Alemanha / BUNDESLIGA
+71625;Alemanha / BUNDESLIGA
+71626;Alemanha / BUNDESLIGA
+71627;Alemanha / BUNDESLIGA
+71628;Alemanha / BUNDESLIGA
+71629;Alemanha / BUNDESLIGA
+71630;Alemanha / BUNDESLIGA
+71632;Alemanha / BUNDESLIGA
+71633;Alemanha / BUNDESLIGA
+71634;Alemanha / BUNDESLIGA
+71635;Alemanha / BUNDESLIGA
+71637;Alemanha / BUNDESLIGA
+71638;Alemanha / BUNDESLIGA
+71639;Alemanha / BUNDESLIGA
+71641;Alemanha / BUNDESLIGA
+71642;Alemanha / BUNDESLIGA
+191;Portugal
+192;Portugal
+193;Portugal
+1804;Portugal
+1944;Portugal
+1974;Portugal
+1979;Portugal
+2380;Portugal
+2383;Portugal
+2387;Portugal
+2388;Portugal
+2391;Portugal
+5028;Portugal
+5633;Portugal
+5844;Portugal
+5845;Portugal
+71643;Portugal
+71654;Portugal
+2614;Portugal
+5954;Portugal
+71644;Portugal
+71645;Portugal
+71646;Portugal
+71647;Portugal
+71648;Portugal
+71649;Portugal
+71650;Portugal
+71651;Portugal
+71652;Portugal
+71653;Portugal
+71655;Portugal
+71656;Portugal
+71657;Portugal
+71658;Portugal
+71659;Portugal
+71660;Portugal
+116;Holanda
+117;Holanda
+118;Holanda
+242;Holanda
+244;Holanda
+245;Holanda
+246;Holanda
+247;Holanda
+250;Holanda
+251;Holanda
+253;Holanda
+256;Holanda
+344;Holanda
+345;Holanda
+346;Holanda
+349;Holanda
+351;Holanda
+352;Holanda
+71859;Holanda
+71860;Holanda
+72488;Holanda
+72489;Holanda
+72490;Holanda
+72491;Holanda
+72492;Holanda
+72493;Holanda
+72494;Holanda
+72495;Holanda
+72496;Holanda
+72497;Holanda
+72498;Holanda
+72499;Holanda
+72500;Holanda
+72501;Holanda
+72502;Holanda
+72503;Holanda
+72504;Holanda
+1706;Suiça
+1950;Suiça
+4965;Suiça
+71670;Suiça
+71671;Suiça
+71672;Suiça
+71673;Suiça
+71674;Suiça
+71675;Suiça
+71676;Suiça
+71677;Suiça
+71678;Suiça
+131;Escocia
+132;Escocia
+1219;Escocia
+1220;Escocia
+1221;Escocia
+1222;Escocia
+1985;Escocia
+1986;Escocia
+1987;Escocia
+2621;Escocia
+5317;Escocia
+5319;Escocia
+71869;Escocia
+72369;Escocia
+72370;Escocia
+72371;Escocia
+72372;Escocia
+72373;Escocia
+72374;Escocia
+72375;Escocia
+72376;Escocia
+72377;Escocia
+72378;Escocia
+72379;Escocia
+72380;Escocia
+72381;Escocia
+72382;Escocia
+72383;Escocia
+72384;Escocia
+72385;Escocia
+72386;Escocia
+72387;Escocia
+1207;Dinamarca
+1208;Dinamarca
+1832;Dinamarca
+2067;Dinamarca
+2069;Dinamarca
+2070;Dinamarca
+2071;Dinamarca
+5225;Dinamarca
+5226;Dinamarca
+5237;Dinamarca
+71867;Dinamarca
+71868;Dinamarca
+135;Russia
+271;Russia
+1217;Russia
+1218;Russia
+1753;Russia
+1941;Russia
+2229;Russia
+2618;Russia
+4143;Russia
+5196;Russia
+5295;Russia
+5301;Russia
+9015;Russia
+9016;Russia
+71870;Russia
+71871;Russia
+174;Belgica / JUPILER PRO LEAGUE
+269;Belgica / JUPILER PRO LEAGUE
+1195;Belgica / JUPILER PRO LEAGUE
+1196;Belgica / JUPILER PRO LEAGUE
+1197;Belgica / JUPILER PRO LEAGUE
+1200;Belgica / JUPILER PRO LEAGUE
+2009;Belgica / JUPILER PRO LEAGUE
+2010;Belgica / JUPILER PRO LEAGUE
+2019;Belgica / JUPILER PRO LEAGUE
+3095;Belgica / JUPILER PRO LEAGUE
+5191;Belgica / JUPILER PRO LEAGUE
+5194;Belgica / JUPILER PRO LEAGUE
+5217;Belgica / JUPILER PRO LEAGUE
+5220;Belgica / JUPILER PRO LEAGUE
+5221;Belgica / JUPILER PRO LEAGUE
+71861;Belgica / JUPILER PRO LEAGUE
+72225;Belgica / JUPILER PRO LEAGUE
+72226;Belgica / JUPILER PRO LEAGUE
+133;Grecia
+198;Grecia
+270;Grecia
+1212;Grecia
+1948;Grecia
+2020;Grecia
+2024;Grecia
+2025;Grecia
+2555;Grecia
+2556;Grecia
+2559;Grecia
+9020;Grecia
+71865;Grecia
+71866;Grecia
+1586;Austria
+2078;Austria
+2081;Austria
+71661;Austria
+71662;Austria
+71663;Austria
+71664;Austria
+71665;Austria
+71666;Austria
+71667;Austria
+71668;Austria
+71669;Austria
+272;Servia
+1223;Servia
+71687;Servia
+71688;Servia
+71689;Servia
+71690;Servia
+71691;Servia
+71692;Servia
+71693;Servia
+71694;Servia
+71695;Servia
+71696;Servia
+71697;Servia
+71698;Servia
+1203;Croacia
+2525;Croacia
+71679;Croacia
+71680;Croacia
+71681;Croacia
+71682;Croacia
+71683;Croacia
+71684;Croacia
+71685;Croacia
+71686;Croacia
+130;Turquia / Turkish Super League
+197;Turquia / Turkish Super League
+273;Turquia / Turkish Super League
+1230;Turquia / Turkish Super League
+1945;Turquia / Turkish Super League
+1989;Turquia / Turkish Super League
+1995;Turquia / Turkish Super League
+1996;Turquia / Turkish Super League
+2625;Turquia / Turkish Super League
+5202;Turquia / Turkish Super League
+5203;Turquia / Turkish Super League
+5204;Turquia / Turkish Super League
+5354;Turquia / Turkish Super League
+5356;Turquia / Turkish Super League
+5361;Turquia / Turkish Super League
+5652;Turquia / Turkish Super League
+5820;Turquia / Turkish Super League
+5821;Turquia / Turkish Super League
+71862;Turquia / Turkish Super League
+71863;Turquia / Turkish Super League
+71864;Turquia / Turkish Super League
+134;Ucrania
+1232;Ucrania
+71699;Ucrania
+71700;Ucrania
+71701;Ucrania
+71702;Ucrania
+71703;Ucrania
+71704;Ucrania
+71705;Ucrania
+71706;Ucrania
+71707;Ucrania
+71708;Ucrania
+71709;Ucrania
+71710;Ucrania
+71711;Ucrania
+71712;Ucrania
+175;Outros Europa
+199;Outros Europa
+1216;Outros Europa
+1695;Outros Europa
+1702;Outros Europa
+1733;Outros Europa
+1746;Outros Europa
+1756;Outros Europa
+2092;Outros Europa
+2126;Outros Europa
+2178;Outros Europa
+2185;Outros Europa
+2375;Outros Europa
+4326;Outros Europa
+4344;Outros Europa
+4347;Outros Europa
+4355;Outros Europa
+5189;Outros Europa
+5242;Outros Europa
+5253;Outros Europa
+5269;Outros Europa
+5288;Outros Europa
+5325;Outros Europa
+9001;Outros Europa
+9030;Outros Europa
+72069;Outros Europa
+72070;Outros Europa
+72071;Outros Europa
+72072;Outros Europa
+72073;Outros Europa
+72074;Outros Europa
+72075;Outros Europa
+72076;Outros Europa
+72077;Outros Europa
+72078;Outros Europa
+72079;Outros Europa
+72080;Outros Europa
+72081;Outros Europa
+72082;Outros Europa
+72083;Outros Europa
+72084;Outros Europa
+72085;Outros Europa
+72086;Outros Europa
+72087;Outros Europa
+72088;Outros Europa
+72089;Outros Europa
+72090;Outros Europa
+72091;Outros Europa
+72092;Outros Europa
+72093;Outros Europa
+72094;Outros Europa
+72095;Outros Europa
+72096;Outros Europa
+72097;Outros Europa
+72098;Outros Europa
+72099;Outros Europa
+72100;Outros Europa
+72101;Outros Europa
+72102;Outros Europa
+72103;Outros Europa
+72104;Outros Europa
+72105;Outros Europa
+72106;Outros Europa
+72107;Outros Europa
+72108;Outros Europa
+72109;Outros Europa
+72110;Outros Europa
+72111;Outros Europa
+72112;Outros Europa
+72113;Outros Europa
+72114;Outros Europa
+72115;Outros Europa
+72116;Outros Europa
+72117;Outros Europa
+72118;Outros Europa
+72119;Outros Europa
+72120;Outros Europa
+72121;Outros Europa
+72122;Outros Europa
+72123;Outros Europa
+72124;Outros Europa
+72125;Outros Europa
+72126;Outros Europa
+72127;Outros Europa
+72128;Outros Europa
+72129;Outros Europa
+72130;Outros Europa
+72131;Outros Europa
+72132;Outros Europa
+72133;Outros Europa
+72134;Outros Europa
+72135;Outros Europa
+72136;Outros Europa
+72137;Outros Europa
+72138;Outros Europa
+72139;Outros Europa
+72140;Outros Europa
+72141;Outros Europa
+72142;Outros Europa
+72143;Outros Europa
+72144;Outros Europa
+72145;Outros Europa
+72146;Outros Europa
+72147;Outros Europa
+72148;Outros Europa
+72149;Outros Europa
+72150;Outros Europa
+72151;Outros Europa
+72152;Outros Europa
+72153;Outros Europa
+72154;Outros Europa
+72155;Outros Europa
+72156;Outros Europa
+72157;Outros Europa
+72158;Outros Europa
+72159;Outros Europa
+72160;Outros Europa
+72161;Outros Europa
+72162;Outros Europa
+72163;Outros Europa
+72164;Outros Europa
+72165;Outros Europa
+72166;Outros Europa
+72167;Outros Europa
+72168;Outros Europa
+72169;Outros Europa
+72170;Outros Europa
+72171;Outros Europa
+72172;Outros Europa
+72173;Outros Europa
+72174;Outros Europa
+72175;Outros Europa
+72176;Outros Europa
+72177;Outros Europa
+72178;Outros Europa
+72179;Outros Europa
+72180;Outros Europa
+72181;Outros Europa
+72182;Outros Europa
+72183;Outros Europa
+72184;Outros Europa
+72185;Outros Europa
+72186;Outros Europa
+72187;Outros Europa
+72188;Outros Europa
+72189;Outros Europa
+72190;Outros Europa
+72191;Outros Europa
+72192;Outros Europa
+72248;Outros Europa
+72249;Outros Europa
+72250;Outros Europa
+72251;Outros Europa
+72259;Outros Europa
+72263;Outros Europa
+72265;Outros Europa
+72388;Outros Europa
+72389;Outros Europa
+72390;Outros Europa
+72391;Outros Europa
+72392;Outros Europa
+72393;Outros Europa
+72394;Outros Europa
+72395;Outros Europa
+72396;Outros Europa
+72397;Outros Europa
+72398;Outros Europa
+72399;Outros Europa
+72400;Outros Europa
+65815;Outros AFC
+65817;Outros AFC
+65846;Outros AFC
+66871;Outros AFC
+66895;Outros AFC
+67024;Outros AFC
+67029;Outros AFC
+67112;Outros AFC
+67114;Outros AFC
+68138;Outros AFC
+69709;Outros AFC
+69710;Outros AFC
+70484;Outros AFC
+70923;Outros AFC
+70924;Outros AFC
+70937;Outros AFC
+72257;Outros AFC
+72258;Outros AFC
+72260;Outros AFC
+72261;Outros AFC
+72262;Outros AFC
+295;China
+297;China
+302;China
+304;China
+314;China
+4092;China
+4094;China
+4168;China
+5171;China
+5173;China
+5175;China
+5180;China
+5181;China
+5184;China
+5185;China
+5586;China
+1348;Arabia Saudita
+1349;Arabia Saudita
+1350;Arabia Saudita
+1489;Arabia Saudita
+1902;Arabia Saudita
+2576;Arabia Saudita
+2577;Arabia Saudita
+2580;Arabia Saudita
+9000;Arabia Saudita
+9002;Arabia Saudita
+9003;Arabia Saudita
+9004;Arabia Saudita
+9005;Arabia Saudita
+9006;Arabia Saudita
+9007;Arabia Saudita
+9010;Arabia Saudita
+9012;Arabia Saudita
+9014;Arabia Saudita
+72252;Arabia Saudita
+72253;Arabia Saudita
+72254;Arabia Saudita
+146;Japao
+147;Japao
+148;Japao
+149;Japao
+150;Japao
+151;Japao
+152;Japao
+153;Japao
+155;Japao
+156;Japao
+157;Japao
+158;Japao
+159;Japao
+161;Japao
+163;Japao
+168;Japao
+169;Japao
+1881;Japao
+2372;Japao
+2373;Japao
+164;Japao
+165;Japao
+167;Japao
+72438;Japao
+72439;Japao
+72440;Japao
+72441;Japao
+72442;Japao
+72443;Japao
+72444;Japao
+72445;Japao
+72446;Japao
+72447;Japao
+72448;Japao
+72449;Japao
+72450;Japao
+72451;Japao
+72452;Japao
+72453;Japao
+72454;Japao
+72455;Japao
+72456;Japao
+72457;Japao
+72458;Japao
+72459;Japao
+72460;Japao
+72461;Japao
+72462;Japao
+72463;Japao
+72464;Japao
+72465;Japao
+72466;Japao
+72467;Japao
+72468;Japao
+72469;Japao
+72470;Japao
+72471;Japao
+72472;Japao
+72473;Japao
+72474;Japao
+72227;Outros da America do Sul
+72228;Outros da America do Sul
+72229;Outros da America do Sul
+72230;Outros da America do Sul
+72231;Outros da America do Sul
+72232;Outros da America do Sul
+72233;Outros da America do Sul
+72234;Outros da America do Sul
+72235;Outros da America do Sul
+72236;Outros da America do Sul
+72237;Outros da America do Sul
+72239;Outros da America do Sul
+72240;Outros da America do Sul
+72241;Outros da America do Sul
+72242;Outros da America do Sul
+72243;Outros da America do Sul
+72244;Outros da America do Sul
+72245;Outros da America do Sul
+72246;Outros da America do Sul
+72247;Outros da America do Sul
+72314;Outros da America do Sul
+72315;Outros da America do Sul
+72316;Outros da America do Sul
+72317;Outros da America do Sul
+72318;Outros da America do Sul
+72319;Outros da America do Sul
+72320;Outros da America do Sul
+72321;Outros da America do Sul
+72322;Outros da America do Sul
+72323;Outros da America do Sul
+72475;Outros da America do Sul
+72476;Outros da America do Sul
+72477;Outros da America do Sul
+72478;Outros da America do Sul
+72479;Outros da America do Sul
+72480;Outros da America do Sul
+72481;Outros da America do Sul
+72482;Outros da America do Sul
+72483;Outros da America do Sul
+72484;Outros da America do Sul
+72485;Outros da America do Sul
+72486;Outros da America do Sul
+72487;Outros da America do Sul
+200;Outros Clubes do Mundo
+4115;Outros Clubes do Mundo
+4171;Outros Clubes do Mundo
+4941;Outros Clubes do Mundo
+5912;Outros Clubes do Mundo
+6044;Outros Clubes do Mundo
+9029;Outros Clubes do Mundo
+9033;Outros Clubes do Mundo
+66877;Outros Clubes do Mundo
+66882;Outros Clubes do Mundo
+68179;Outros Clubes do Mundo
+69706;Outros Clubes do Mundo
+69714;Outros Clubes do Mundo
+70481;Outros Clubes do Mundo
+70487;Outros Clubes do Mundo
+70490;Outros Clubes do Mundo
+70930;Outros Clubes do Mundo
+71134;Outros Clubes do Mundo
+71135;Outros Clubes do Mundo
+71212;Outros Clubes do Mundo
+71311;Outros Clubes do Mundo
+71450;Outros Clubes do Mundo
+71574;Outros Clubes do Mundo
+71576;Outros Clubes do Mundo
+71577;Outros Clubes do Mundo
+72255;Outros Clubes do Mundo
+72256;Outros Clubes do Mundo
+72264;Outros Clubes do Mundo
+72266;Outros Clubes do Mundo
+72267;Outros Clubes do Mundo
+72268;Outros Clubes do Mundo
+72269;Outros Clubes do Mundo
+72270;Outros Clubes do Mundo
+72271;Outros Clubes do Mundo
+72272;Outros Clubes do Mundo
+72273;Outros Clubes do Mundo
+72274;Outros Clubes do Mundo
+72275;Outros Clubes do Mundo
+72276;Outros Clubes do Mundo
+72284;Outros Clubes do Mundo
+72285;Outros Clubes do Mundo
+72286;Outros Clubes do Mundo
+72287;Outros Clubes do Mundo
+72288;Outros Clubes do Mundo
+72289;Outros Clubes do Mundo
+72290;Outros Clubes do Mundo
+72291;Outros Clubes do Mundo
+72292;Outros Clubes do Mundo
+72293;Outros Clubes do Mundo
+72294;Outros Clubes do Mundo
+72295;Outros Clubes do Mundo
+72296;Outros Clubes do Mundo
+72297;Outros Clubes do Mundo
+72298;Outros Clubes do Mundo
+72299;Outros Clubes do Mundo
+72300;Outros Clubes do Mundo
+72301;Outros Clubes do Mundo
+72302;Outros Clubes do Mundo
+72303;Outros Clubes do Mundo
+72304;Outros Clubes do Mundo
+72305;Outros Clubes do Mundo
+72306;Outros Clubes do Mundo
+72307;Outros Clubes do Mundo
+72308;Outros Clubes do Mundo
+72309;Outros Clubes do Mundo
+72310;Outros Clubes do Mundo
+72311;Outros Clubes do Mundo
+72312;Outros Clubes do Mundo
+72313;Outros Clubes do Mundo
+72401;Outros Clubes do Mundo
+72402;Outros Clubes do Mundo
+72403;Outros Clubes do Mundo
+72404;Outros Clubes do Mundo
+72405;Outros Clubes do Mundo
+72406;Outros Clubes do Mundo
+72407;Outros Clubes do Mundo
+72408;Outros Clubes do Mundo
+72409;Outros Clubes do Mundo
+72410;Outros Clubes do Mundo
+72411;Outros Clubes do Mundo
+72412;Outros Clubes do Mundo
+72413;Outros Clubes do Mundo
+72414;Outros Clubes do Mundo
+72415;Outros Clubes do Mundo
