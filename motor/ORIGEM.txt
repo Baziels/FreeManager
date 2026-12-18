@@ -1,0 +1,8 @@
+pes21-ml 1.1.0 • Windows x64
+Autor: Felipe Mikeias
+Projeto: https://github.com/felipemikeias/pes21-ml-editor
+Licença do motor à escolha entre MIT e Apache-2.0.
+Consulte LICENSE-MIT, LICENSE-APACHE e THIRD_PARTY_NOTICES.md.
+O Free Manager usa o executável de linha de comando para ler e gravar saves.
+SHA-256 do binário incluído:
+DCDDE981B8E29C35B87F8A4CBCFB1D5F707502CA58498A13E009C66932CD6490
