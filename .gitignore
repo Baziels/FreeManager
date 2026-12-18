@@ -1,0 +1,13 @@
+dist/
+bin/
+obj/
+.vs/
+*.user
+*.pdb
+*.log
+*.zip
+*.bak
+*.GOGOSZ*
+ML????????
+data.dat
+description.dat

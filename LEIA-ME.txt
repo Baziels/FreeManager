@@ -1,0 +1,44 @@
+FREE MANAGER 1.9.0   |   EDIÇÃO DOURADA
+Feito por Baziels   •   MIT   •   Windows x64
+
+Troque de clube na Master Liga sem avançar a data da carreira.
+Compatibilidade testada com PES 2021 para PC e GOGOSZ Ultimate 2027.
+O editor requer os arquivos auxiliares do patch. Não há suporte confirmado
+para o PES original, Football Life ou outros patches.
+
+ANTES DE COMEÇAR
+Extraia a pasta inteira do ZIP. Mantenha a pasta motor ao lado de FreeManager.exe.
+Use Windows de 64 bits com .NET Framework 4.8. Não precisa instalar o Sider
+para usar o editor. Use somente em carreiras próprias e offline.
+
+PRIMEIRA TROCA
+1. Salve a carreira e feche o PES para evitar gravações simultâneas.
+2. Execute FreeManager.exe. Escolha o slot e clique em Ler carreira.
+   Se necessário, use Abrir arquivo e escolha o ML sem extensão. Exemplo:
+   Documentos\KONAMI\eFootball PES 2021 SEASON UPDATE\<perfil>\save\ML00000000
+3. Confira o clube e a data. Busque o destino por nome, país, liga ou ID.
+   Ctrl+F ativa a pesquisa. Selecione o clube na lista.
+4. Escolha Novo slot, selecione um espaço livre e confirme. Prefira os slots
+   1 a 10 quando possível. O original permanece intacto.
+5. Abra o PES e carregue o novo slot. Confira tabela, calendário, negociações,
+   orçamento e a primeira partida antes de continuar a carreira.
+
+AÇÕES PERMANENTES
+Substituir original grava sobre o slot selecionado sem manter backup.
+Excluir slot remove o arquivo ML e seus complementos GOGOSZ reconhecidos,
+sem passar pela Lixeira. Confira o número e a pasta na janela de confirmação.
+Essas ações não têm desfazer. Se quiser preservar o progresso, use Novo slot.
+
+SOLUÇÃO DE PROBLEMAS
+• Motor incompatível: extraia o ZIP inteiro novamente, mantendo a pasta motor.
+• Arquivos GOGOSZ ausentes ou desatualizados: salve pelo jogo em um slot
+  livre entre 1 e 10, feche o jogo e releia essa carreira.
+• Clube ausente: confira o filtro. Somente clubes com calendário reconhecido
+  aparecem na lista. Algumas datas e competições podem ser incompatíveis.
+• Save alterado: não grave por cima. Clique em Atualizar slots e leia novamente.
+• Se uma operação for interrompida, confira a mensagem antes de continuar.
+  Preserve eventuais arquivos temporários de recuperação até conferir o slot.
+
+Projeto independente, sem vínculo oficial com a KONAMI ou a equipe GOGOSZ.
+Não inclui o jogo, o patch ou carreiras pessoais. Motor pes21-ml de Felipe
+Mikeias. Consulte LICENSE e os avisos na pasta motor.
