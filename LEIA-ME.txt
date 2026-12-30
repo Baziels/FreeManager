@@ -1,4 +1,4 @@
-FREE MANAGER 1.9.0   |   EDIÇÃO DOURADA
+FREE MANAGER 1.9.1   |   EDIÇÃO DOURADA
 Feito por Baziels   •   MIT   •   Windows x64
 
 Troque de clube na Master Liga sem avançar a data da carreira.
@@ -33,8 +33,9 @@ SOLUÇÃO DE PROBLEMAS
 • Motor incompatível: extraia o ZIP inteiro novamente, mantendo a pasta motor.
 • Arquivos GOGOSZ ausentes ou desatualizados: salve pelo jogo em um slot
   livre entre 1 e 10, feche o jogo e releia essa carreira.
-• Clube ausente: confira o filtro. Somente clubes com calendário reconhecido
-  aparecem na lista. Algumas datas e competições podem ser incompatíveis.
+• Sem jogos ou Liga incerta — o clube aparece na lista, mas a troca fica
+  bloqueada. A liga deve ter pelo menos nove rodadas consecutivas desde
+  a primeira, sem repetições. A agenda também precisa ser validada.
 • Save alterado: não grave por cima. Clique em Atualizar slots e leia novamente.
 • Se uma operação for interrompida, confira a mensagem antes de continuar.
   Preserve eventuais arquivos temporários de recuperação até conferir o slot.
